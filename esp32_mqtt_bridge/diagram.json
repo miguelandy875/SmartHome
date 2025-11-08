@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "author": "Smart Home System",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp32",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "esp32:TX2",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp32:RX2",
+      "$serialMonitor:TX",
+      "",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

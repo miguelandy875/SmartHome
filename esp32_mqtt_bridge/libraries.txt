@@ -1,0 +1,7 @@
+# ESP32 MQTT Bridge - Required Libraries
+
+# MQTT Client Library
+PubSubClient
+
+# JSON Parsing Library
+ArduinoJson

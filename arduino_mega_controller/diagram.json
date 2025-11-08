@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "author": "Smart Home System",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": -100,
+      "left": 200,
+      "attrs": {
+        "temperature": "24",
+        "humidity": "55"
+      }
+    },
+    {
+      "type": "wokwi-pir-motion-sensor",
+      "id": "pir1",
+      "top": -50,
+      "left": 350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pir-motion-sensor",
+      "id": "pir2",
+      "top": 50,
+      "left": 350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr1",
+      "top": 150,
+      "left": 350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "relay1",
+      "top": -150,
+      "left": 500,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "relay2",
+      "top": -50,
+      "left": 500,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "relay3",
+      "top": 50,
+      "left": 500,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "relay4",
+      "top": 150,
+      "left": 500,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -150,
+      "left": 650,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -50,
+      "left": 650,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": 50,
+      "left": 650,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": 150,
+      "left": 650,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer1",
+      "top": 250,
+      "left": 650,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-membrane-keypad",
+      "id": "keypad1",
+      "top": -100,
+      "left": 800,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "dht1:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "dht1:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "dht1:SDA",
+      "mega:2",
+      "green",
+      []
+    ],
+    [
+      "pir1:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "pir1:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pir1:OUT",
+      "mega:3",
+      "green",
+      []
+    ],
+    [
+      "pir2:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "pir2:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pir2:OUT",
+      "mega:4",
+      "green",
+      []
+    ],
+    [
+      "ldr1:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "ldr1:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ldr1:AO",
+      "mega:A0",
+      "green",
+      []
+    ],
+    [
+      "relay1:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "relay1:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "relay1:IN",
+      "mega:5",
+      "green",
+      []
+    ],
+    [
+      "relay2:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "relay2:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "relay2:IN",
+      "mega:6",
+      "green",
+      []
+    ],
+    [
+      "relay3:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "relay3:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "relay3:IN",
+      "mega:7",
+      "green",
+      []
+    ],
+    [
+      "relay4:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "relay4:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "relay4:IN",
+      "mega:8",
+      "green",
+      []
+    ],
+    [
+      "led1:A",
+      "mega:9",
+      "green",
+      []
+    ],
+    [
+      "led1:C",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led2:A",
+      "mega:10",
+      "green",
+      []
+    ],
+    [
+      "led2:C",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led3:A",
+      "mega:11",
+      "green",
+      []
+    ],
+    [
+      "led3:C",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "servo1:V+",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "servo1:GND",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "servo1:PWM",
+      "mega:12",
+      "orange",
+      []
+    ],
+    [
+      "buzzer1:1",
+      "mega:13",
+      "green",
+      []
+    ],
+    [
+      "buzzer1:2",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "keypad1:R1",
+      "mega:22",
+      "green",
+      []
+    ],
+    [
+      "keypad1:R2",
+      "mega:23",
+      "green",
+      []
+    ],
+    [
+      "keypad1:R3",
+      "mega:24",
+      "green",
+      []
+    ],
+    [
+      "keypad1:R4",
+      "mega:25",
+      "green",
+      []
+    ],
+    [
+      "keypad1:C1",
+      "mega:26",
+      "blue",
+      []
+    ],
+    [
+      "keypad1:C2",
+      "mega:27",
+      "blue",
+      []
+    ],
+    [
+      "keypad1:C3",
+      "mega:28",
+      "blue",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

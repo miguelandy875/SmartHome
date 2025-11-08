@@ -1,0 +1,9 @@
+[wokwi]
+version = 1
+elf = ""
+firmware = ""
+
+[[net.forward]]
+# Forward port for MQTT broker communication
+from = "1883"
+to = "1883"

@@ -1,0 +1,10 @@
+# Arduino Mega Controller - Required Libraries
+
+# DHT Sensor Library
+DHT sensor library
+
+# JSON Parsing Library
+ArduinoJson
+
+# Keypad Library
+Keypad
